@@ -43,7 +43,9 @@
     "tvs": "count",
     "electronics": "count",
     "home": "count",
-    "general_merchandise": "count"
+    "general_merchandise": "count",
+    "spices": "oz",
+    "clothing": "count"
   },
   "bases": {
     "fl_oz":      { "dimension": "volume", "base_amount": 1,   "label": "fl oz" },

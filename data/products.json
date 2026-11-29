@@ -303,5 +303,101 @@
     "is_store_brand": false,
     "size_value": 1,
     "size_unit": "count"
+  },
+  "paprika-store-brand": {
+    "name": "Paprika, Great Value (store brand, size unknown)",
+    "category": "spices",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "onion-powder-store-brand": {
+    "name": "Onion powder, Great Value (store brand, size unknown)",
+    "category": "spices",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "chili-powder-store-brand": {
+    "name": "Chili powder, Great Value (store brand, size unknown)",
+    "category": "spices",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "butter-dish-embossed-better-homes-gardens": {
+    "name": "Butter dish, embossed, Better Homes & Gardens (best reading of 'BHG EMB BUTR')",
+    "category": "home",
+    "brand": "Better Homes & Gardens",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "serving-board": {
+    "name": "Serving board (brand unknown)",
+    "category": "home",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "sheet-set-queen-serta": {
+    "name": "Serta sheet set, queen (best reading of 'SERTA SS QU')",
+    "category": "home",
+    "brand": "Serta",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "pillow-queen-allswell": {
+    "name": "Allswell pillow, queen (best reading of 'AW HYG PLW Q')",
+    "category": "home",
+    "brand": "Allswell",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "serving-tray-wood": {
+    "name": "Wooden server / serving tray (brand unknown)",
+    "category": "home",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "cups-mugs": {
+    "name": "Cups / mugs (exact product unknown)",
+    "category": "home",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "pillow-huge-mainstays": {
+    "name": "Mainstays 'huge' pillow (best reading of 'MS HUGE PLW')",
+    "category": "home",
+    "brand": "Mainstays",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "shoes-mens": {
+    "name": "Men's shoes (brand and model unknown)",
+    "category": "clothing",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "chips-dip-flavor-pringles": {
+    "name": "Pringles 'dip' flavored chips (flavor and can size unknown)",
+    "category": "snacks",
+    "brand": "Pringles",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
   }
 }
