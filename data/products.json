@@ -737,12 +737,12 @@
     "size_unit": "count"
   },
   "laundry-detergent-pods-fresh-24ct-arm-hammer": {
-    "name": "Arm & Hammer laundry detergent unit-dose pods, Fresh, 24 ct",
+    "name": "Arm & Hammer laundry detergent unit-dose pods, Fresh, 24 ct (sold by count, so no per-fl-oz price)",
     "category": "laundry_detergent",
     "brand": "Arm & Hammer",
     "is_store_brand": false,
-    "size_value": 24,
-    "size_unit": "count"
+    "size_value": null,
+    "size_unit": null
   },
   "paper-towels-premium-96-sheets": {
     "name": "Paper towels, premium, 96 sheets (receipt 'PB PRMIUM ... NBE 96CT')",
@@ -801,12 +801,12 @@
     "size_unit": "count"
   },
   "toilet-bowl-cleaner-bleach-2-5oz": {
-    "name": "Toilet bowl cleaner with bleach, 2.5 oz",
+    "name": "Toilet bowl cleaner with bleach, 2.5 oz (solid, so no per-fl-oz price)",
     "category": "cleaning_supplies",
     "brand": null,
     "is_store_brand": false,
-    "size_value": 2.5,
-    "size_unit": "oz"
+    "size_value": null,
+    "size_unit": null
   },
   "toilet-bowl-cleaner-alt-fresh-lysol": {
     "name": "Lysol toilet bowl cleaner, 'ALT FRESH' scent (1 bottle, size not printed)",
