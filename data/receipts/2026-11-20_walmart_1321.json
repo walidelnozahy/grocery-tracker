@@ -1,20 +1,20 @@
 {
-  "id": "2026-11-29_walmart_0125",
+  "id": "2026-11-20_walmart_1321",
   "store": {
     "chain": "walmart",
     "name": "Walmart - Pleasanton",
     "address": "4501 Rosewood Dr",
     "city": "Pleasanton, CA"
   },
-  "date": "2026-11-29",
-  "time": "01:25",
+  "date": "2026-11-20",
+  "time": "13:21",
   "subtotal": 93.61,
   "tax": 8.58,
   "total": 102.19,
   "payment_type": "cash",
-  "image_path": "receipts/2026/2026-11-29_walmart_0125.jpg",
+  "image_path": "receipts/2026/2026-11-20_walmart_1321.jpg",
   "parsed_at": "2026-11-29T01:28:50Z",
-  "notes": "Date/time NOT printed in the photo (bottom of receipt cut off); owner doesn't remember. Used the photo's file-name timestamp (2026-11-29 01:25), so the real purchase was probably earlier. Tax 10.25% on the 3 taxable lines. Cash: tendered 102.20, rounding 0.04, change 0.05.",
+  "notes": "Date/time from a second, complete photo of the same receipt (the first photo had the bottom cut off). Tax 10.25% on the 3 taxable lines. Cash: tendered 102.20, rounding 0.04, change 0.05.",
   "items": [
     {
       "line_no": 1,

@@ -14,11 +14,11 @@ date,store_chain,store_name,product_key,product_name,category,brand,is_store_bra
 2026-11-12,walmart,Walmart - Pleasanton,shoes-mens,Men's shoes (brand and model unknown),clothing,,false,1,30.98,30.98,false,30.9800,count,2026-11-12_walmart_1327
 2026-11-12,walmart,Walmart - Pleasanton,chips-dip-flavor-pringles,Pringles 'dip' flavored chips (flavor and can size unknown),snacks,Pringles,false,1,2.27,2.27,false,,oz,2026-11-12_walmart_1327
 2026-11-12,walmart,Walmart - Pleasanton,chips-dip-flavor-pringles,Pringles 'dip' flavored chips (flavor and can size unknown),snacks,Pringles,false,1,2.27,2.27,false,,oz,2026-11-12_walmart_1327
-2026-11-29,walmart,Walmart - Pleasanton,milk-flavored-ready-to-drink-nesquik,Nesquik ready-to-drink flavored milk (flavor and size unknown),milk,Nesquik,false,1,1.48,1.48,false,,fl_oz,2026-11-29_walmart_0125
-2026-11-29,walmart,Walmart - Pleasanton,milk-store-brand,"Milk, Walmart store brand (type and size unknown)",milk,,true,1,3.17,3.17,false,,fl_oz,2026-11-29_walmart_0125
-2026-11-29,walmart,Walmart - Pleasanton,blanket-mainstays,"Blanket, Mainstays (receipt says 'T': probably twin, maybe throw)",home,Mainstays,false,1,23.94,23.94,false,23.9400,count,2026-11-29_walmart_0125
-2026-11-29,walmart,Walmart - Pleasanton,bedding-bed-in-a-bag-mainstays,"Bed-in-a-bag bedding set, Mainstays (bed size unknown)",home,Mainstays,false,1,39.82,39.82,false,39.8200,count,2026-11-29_walmart_0125
-2026-11-29,walmart,Walmart - Pleasanton,chips-cheddar-cheese-pringles,Pringles Cheddar Cheese (can size unknown),snacks,Pringles,false,1,2.38,2.38,false,,oz,2026-11-29_walmart_0125
-2026-11-29,walmart,Walmart - Pleasanton,candy-chocolate-checkout-unknown,Chocolate candy from the checkout lane (exact product unknown),snacks,,false,1,1.57,1.57,false,,oz,2026-11-29_walmart_0125
-2026-11-29,walmart,Walmart - Pleasanton,candy-wafer-bar-kinder-bueno,Kinder Bueno wafer bar,snacks,Kinder,false,1,1.27,1.27,false,,oz,2026-11-29_walmart_0125
-2026-11-29,walmart,Walmart - Pleasanton,walmart-site-merch-unknown,Walmart 'SITE MERCH' item (unknown product),general_merchandise,,false,1,19.98,19.98,false,19.9800,count,2026-11-29_walmart_0125
+2026-11-20,walmart,Walmart - Pleasanton,milk-flavored-ready-to-drink-nesquik,Nesquik ready-to-drink flavored milk (flavor and size unknown),milk,Nesquik,false,1,1.48,1.48,false,,fl_oz,2026-11-20_walmart_1321
+2026-11-20,walmart,Walmart - Pleasanton,milk-store-brand,"Milk, Walmart store brand (type and size unknown)",milk,,true,1,3.17,3.17,false,,fl_oz,2026-11-20_walmart_1321
+2026-11-20,walmart,Walmart - Pleasanton,blanket-mainstays,"Blanket, Mainstays (receipt says 'T': probably twin, maybe throw)",home,Mainstays,false,1,23.94,23.94,false,23.9400,count,2026-11-20_walmart_1321
+2026-11-20,walmart,Walmart - Pleasanton,bedding-bed-in-a-bag-mainstays,"Bed-in-a-bag bedding set, Mainstays (bed size unknown)",home,Mainstays,false,1,39.82,39.82,false,39.8200,count,2026-11-20_walmart_1321
+2026-11-20,walmart,Walmart - Pleasanton,chips-cheddar-cheese-pringles,Pringles Cheddar Cheese (can size unknown),snacks,Pringles,false,1,2.38,2.38,false,,oz,2026-11-20_walmart_1321
+2026-11-20,walmart,Walmart - Pleasanton,candy-chocolate-checkout-unknown,Chocolate candy from the checkout lane (exact product unknown),snacks,,false,1,1.57,1.57,false,,oz,2026-11-20_walmart_1321
+2026-11-20,walmart,Walmart - Pleasanton,candy-wafer-bar-kinder-bueno,Kinder Bueno wafer bar,snacks,Kinder,false,1,1.27,1.27,false,,oz,2026-11-20_walmart_1321
+2026-11-20,walmart,Walmart - Pleasanton,walmart-site-merch-unknown,Walmart 'SITE MERCH' item (unknown product),general_merchandise,,false,1,19.98,19.98,false,19.9800,count,2026-11-20_walmart_1321
