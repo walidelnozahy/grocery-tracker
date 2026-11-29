@@ -1,0 +1,52 @@
+{
+  "id": "2026-11-21_target_1732",
+  "store": {
+    "chain": "target",
+    "name": "Target - San Ramon",
+    "address": "2610 Bishop Dr",
+    "city": "San Ramon, CA"
+  },
+  "date": "2026-11-21",
+  "time": "17:32",
+  "subtotal": 13.2,
+  "tax": 1.29,
+  "total": 14.49,
+  "payment_type": "card",
+  "image_path": "receipts/2026/2026-11-21_target_1732.jpg",
+  "parsed_at": "2026-11-29T01:40:40Z",
+  "notes": "Tax 9.75%. Total savings $8.80.",
+  "items": [
+    {
+      "line_no": 1,
+      "receipt_text": "AND TIGHTS",
+      "item_code": "025004510",
+      "product_key": "tights-a-new-day",
+      "quantity": 1,
+      "unit_of_sale": "each",
+      "price_paid": 6.0,
+      "regular_price": 10.0,
+      "discount": 4.0,
+      "on_sale": true,
+      "weighed": false,
+      "confidence": "medium",
+      "needs_review": false,
+      "review_note": "Best reading: AND = A New Day (Target brand)."
+    },
+    {
+      "line_no": 2,
+      "receipt_text": "AND TIGHTS",
+      "item_code": "025005418",
+      "product_key": "tights-a-new-day",
+      "quantity": 1,
+      "unit_of_sale": "each",
+      "price_paid": 7.2,
+      "regular_price": 12.0,
+      "discount": 4.8,
+      "on_sale": true,
+      "weighed": false,
+      "confidence": "medium",
+      "needs_review": false,
+      "review_note": "Best reading: AND = A New Day; different barcode and regular price from line 1, so probably a different style."
+    }
+  ]
+}

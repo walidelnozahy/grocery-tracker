@@ -1,0 +1,52 @@
+{
+  "id": "2026-11-23_trader-joes_2027",
+  "store": {
+    "chain": "trader-joes",
+    "name": "Trader Joe's - San Ramon",
+    "address": "300 Market Place",
+    "city": "San Ramon, CA"
+  },
+  "date": "2026-11-23",
+  "time": "20:27",
+  "subtotal": 21.34,
+  "tax": 0.0,
+  "total": 21.34,
+  "payment_type": "mobile",
+  "image_path": "receipts/2026/2026-11-23_trader-joes_2027.jpg",
+  "parsed_at": "2026-11-29T01:40:40Z",
+  "notes": "No tax. Paid by mobile wallet (Visa).",
+  "items": [
+    {
+      "line_no": 1,
+      "receipt_text": "LEMON SPATCHCOCKED CHICK",
+      "item_code": null,
+      "product_key": "chicken-spatchcocked-lemon-store-brand",
+      "quantity": 1,
+      "unit_of_sale": "each",
+      "price_paid": 19.35,
+      "regular_price": 19.35,
+      "discount": 0.0,
+      "on_sale": false,
+      "weighed": false,
+      "confidence": "high",
+      "needs_review": false,
+      "review_note": null
+    },
+    {
+      "line_no": 2,
+      "receipt_text": "TOMATO BASIL MARINARA",
+      "item_code": null,
+      "product_key": "pasta-sauce-marinara-tomato-basil-store-brand",
+      "quantity": 1,
+      "unit_of_sale": "each",
+      "price_paid": 1.99,
+      "regular_price": 1.99,
+      "discount": 0.0,
+      "on_sale": false,
+      "weighed": false,
+      "confidence": "high",
+      "needs_review": false,
+      "review_note": null
+    }
+  ]
+}

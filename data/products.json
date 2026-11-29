@@ -399,5 +399,709 @@
     "is_store_brand": false,
     "size_value": null,
     "size_unit": null
+  },
+  "item-18x30-classic-point": {
+    "name": "Ross '18X30 CLASSIC POIN' (an 18x30 in item, probably a rug or bath mat)",
+    "category": "home",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "item-sf-white-gray-ext-tu": {
+    "name": "Ross '&sf wht/gry ext tu' (white/gray item, unknown)",
+    "category": "general_merchandise",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "item-10-bd-black-light-gray": {
+    "name": "Ross '& 10 bd blk/lt gr' (black/light gray item, unknown)",
+    "category": "general_merchandise",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "top-universal-thread": {
+    "name": "Top, Universal Thread (receipt: 'UT-Tops')",
+    "category": "clothing",
+    "brand": "Universal Thread",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "sweater-universal-thread": {
+    "name": "Sweater, Universal Thread (receipt: 'UT-Sweater')",
+    "category": "clothing",
+    "brand": "Universal Thread",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "sweater-a-new-day": {
+    "name": "Sweater, A New Day (receipt: 'AND-Sweater')",
+    "category": "clothing",
+    "brand": "A New Day",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "tights-a-new-day": {
+    "name": "Tights, A New Day (receipt: 'AND TIGHTS')",
+    "category": "clothing",
+    "brand": "A New Day",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "water-smartwater": {
+    "name": "Smartwater (size unknown)",
+    "category": "water",
+    "brand": "Smartwater",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "chips-doritos": {
+    "name": "Doritos (flavor and size unknown)",
+    "category": "snacks",
+    "brand": "Doritos",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "room-essentials-item": {
+    "name": "Room Essentials home item (exact product unknown)",
+    "category": "home",
+    "brand": "Room Essentials",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "milk-organic-half-gallon-store-brand": {
+    "name": "Milk, organic, half gallon (store brand; whole/2% not printed)",
+    "category": "milk",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": 0.5,
+    "size_unit": "gal"
+  },
+  "eggs-large-organic-brown-store-brand": {
+    "name": "Eggs, large, organic, brown (store brand, count unknown)",
+    "category": "eggs",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "chocolate-dark-3-pack-store-brand": {
+    "name": "Dark chocolate, 3 pack (store brand, size unknown)",
+    "category": "snacks",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "sugar-cane-organic-store-brand": {
+    "name": "Sugar, organic cane (store brand, size unknown)",
+    "category": "sugar",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "flour-all-purpose-unbleached-store-brand": {
+    "name": "Flour, unbleached all purpose (store brand, size unknown)",
+    "category": "flour",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "madeleines-store-brand": {
+    "name": "Madeleines (store brand, size unknown)",
+    "category": "snacks",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "cocoa-powder-unsweetened-store-brand": {
+    "name": "Cocoa powder, unsweetened (store brand, size unknown)",
+    "category": "baking",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "vanilla-paste-bourbon-store-brand": {
+    "name": "Vanilla paste, bourbon (store brand; receipt ends in '4', size not confirmed)",
+    "category": "baking",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "baking-powder-store-brand": {
+    "name": "Baking powder (store brand, size unknown)",
+    "category": "baking",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "chicken-spatchcocked-lemon-store-brand": {
+    "name": "Chicken, spatchcocked, lemon (store brand; priced per package, weight not printed)",
+    "category": "poultry",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "pasta-sauce-marinara-tomato-basil-store-brand": {
+    "name": "Pasta sauce, tomato basil marinara (store brand, size unknown)",
+    "category": "pasta_sauce",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "beverage-fathers-brewing-american": {
+    "name": "'Fathers Brewing American' (one bottle/can with deposit, taxed; probably beer)",
+    "category": "beverages",
+    "brand": "Fathers Brewing",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "potatoes-dutch-yellow": {
+    "name": "Potatoes, Dutch yellow, bag (receipt says '3', maybe 3 lb; not confirmed)",
+    "category": "produce_vegetables",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "onions-yellow-jumbo": {
+    "name": "Onions, yellow, jumbo (sold each)",
+    "category": "produce_vegetables",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "food-storage-bags-variety-168ct-sure-fresh": {
+    "name": "Food storage bags, variety, 168 ct (Sure Fresh; receipt 'SFRSH')",
+    "category": "household",
+    "brand": "Sure Fresh",
+    "is_store_brand": false,
+    "size_value": 168,
+    "size_unit": "count"
+  },
+  "candy-gummy-bears-gold-4oz-haribo": {
+    "name": "Haribo Goldbears gummy bears, 4 oz bag",
+    "category": "snacks",
+    "brand": "Haribo",
+    "is_store_brand": false,
+    "size_value": 4,
+    "size_unit": "oz"
+  },
+  "fabric-softener-april-fresh-44floz-downy": {
+    "name": "Downy liquid fabric softener, April Fresh, 44 fl oz",
+    "category": "laundry_detergent",
+    "brand": "Downy",
+    "is_store_brand": false,
+    "size_value": 44,
+    "size_unit": "fl_oz"
+  },
+  "bathroom-cleaner-foam-bleach-32floz": {
+    "name": "Foam bathroom cleaner with bleach, 32 fl oz",
+    "category": "cleaning_supplies",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 32,
+    "size_unit": "fl_oz"
+  },
+  "kitchen-cleaner-spray-bleach-24floz-comet": {
+    "name": "Comet kitchen spray with bleach, 24 fl oz",
+    "category": "cleaning_supplies",
+    "brand": "Comet",
+    "is_store_brand": false,
+    "size_value": 24,
+    "size_unit": "fl_oz"
+  },
+  "shampoo-blue-volume-28floz-lotus": {
+    "name": "Lotus Blue volume shampoo, 28 fl oz",
+    "category": "personal_care",
+    "brand": "Lotus",
+    "is_store_brand": false,
+    "size_value": 28,
+    "size_unit": "fl_oz"
+  },
+  "body-wash-watermelon-mojito-24floz": {
+    "name": "Body wash, watermelon mojito, 24 fl oz (receipt 'PS BODY ... BW')",
+    "category": "personal_care",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 24,
+    "size_unit": "fl_oz"
+  },
+  "cleaner-all-purpose-trigger-32floz-scrub-free": {
+    "name": "Scrub Free all-purpose cleaner, trigger spray, 32 fl oz",
+    "category": "cleaning_supplies",
+    "brand": "Scrub Free",
+    "is_store_brand": false,
+    "size_value": 32,
+    "size_unit": "fl_oz"
+  },
+  "sponges-non-scratch-3ct-scrub-buddies": {
+    "name": "Scrub Buddies non-scratch sponges, 3 pack",
+    "category": "household",
+    "brand": "Scrub Buddies",
+    "is_store_brand": false,
+    "size_value": 3,
+    "size_unit": "count"
+  },
+  "scourer-mini-handle-scrub-buddies": {
+    "name": "Scrub Buddies scourer with mini handle",
+    "category": "household",
+    "brand": "Scrub Buddies",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "toilet-bowl-freshener-tabs-2ct": {
+    "name": "Toilet bowl freshener tabs, 2 ct",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 2,
+    "size_unit": "count"
+  },
+  "cleaning-towels-microfiber-2ct": {
+    "name": "Microfiber cleaning towels, 2 pack",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 2,
+    "size_unit": "count"
+  },
+  "cleaning-cloths-white-2ct": {
+    "name": "Cleaning cloths, white, 2 pack",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 2,
+    "size_unit": "count"
+  },
+  "essn-flex-ds-mint-13g-7ct": {
+    "name": "'ESSN FLEX DS 13G MINT 7CT' (unknown mint item, 7 ct)",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 7,
+    "size_unit": "count"
+  },
+  "glass-cooler-smoke-classic-19oz": {
+    "name": "Drinking glass, 'Smoke Classic Cooler', 19.25 oz",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "hand-soap-milk-honey-16floz": {
+    "name": "Hand soap, milk & honey, 16 fl oz (receipt 'SPAS')",
+    "category": "personal_care",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 16,
+    "size_unit": "fl_oz"
+  },
+  "toilet-bowl-cleaner-lavender-lysol": {
+    "name": "Lysol toilet bowl cleaner, lavender (1 bottle, size not printed)",
+    "category": "cleaning_supplies",
+    "brand": "Lysol",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "scrubbers-stainless-steel-2ct-brillo": {
+    "name": "Brillo stainless steel scrubbers, 2 pack",
+    "category": "household",
+    "brand": "Brillo",
+    "is_store_brand": false,
+    "size_value": 2,
+    "size_unit": "count"
+  },
+  "laundry-detergent-pods-fresh-24ct-arm-hammer": {
+    "name": "Arm & Hammer laundry detergent unit-dose pods, Fresh, 24 ct",
+    "category": "laundry_detergent",
+    "brand": "Arm & Hammer",
+    "is_store_brand": false,
+    "size_value": 24,
+    "size_unit": "count"
+  },
+  "paper-towels-premium-96-sheets": {
+    "name": "Paper towels, premium, 96 sheets (receipt 'PB PRMIUM ... NBE 96CT')",
+    "category": "paper_towels",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 96,
+    "size_unit": "sheets"
+  },
+  "window-cleaner-40floz": {
+    "name": "Window cleaner, 40 fl oz (receipt 'BNS WINDOW CLEANER 40Z')",
+    "category": "cleaning_supplies",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 40,
+    "size_unit": "fl_oz"
+  },
+  "bath-glove-and-pad-assorted": {
+    "name": "Bath glove & pad, assorted (receipt '... AST ELVTD')",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "bath-sponge-set-2ct": {
+    "name": "Bath sponge set, 2 pack",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 2,
+    "size_unit": "count"
+  },
+  "hand-soap-coastal-cedar-16floz": {
+    "name": "Liquid hand soap, coastal cedar, 16 fl oz (receipt 'DH LHS')",
+    "category": "personal_care",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 16,
+    "size_unit": "fl_oz"
+  },
+  "toilet-cleaner-pink-power-14-5floz": {
+    "name": "Toilet cleaner, Pink Power, 14.5 fl oz",
+    "category": "cleaning_supplies",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 14.5,
+    "size_unit": "fl_oz"
+  },
+  "toilet-brush-with-holder-scrub-buddies": {
+    "name": "Scrub Buddies toilet bowl brush with holder",
+    "category": "household",
+    "brand": "Scrub Buddies",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "toilet-bowl-cleaner-bleach-2-5oz": {
+    "name": "Toilet bowl cleaner with bleach, 2.5 oz",
+    "category": "cleaning_supplies",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 2.5,
+    "size_unit": "oz"
+  },
+  "toilet-bowl-cleaner-alt-fresh-lysol": {
+    "name": "Lysol toilet bowl cleaner, 'ALT FRESH' scent (1 bottle, size not printed)",
+    "category": "cleaning_supplies",
+    "brand": "Lysol",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "dollar-tree-misc-unknown": {
+    "name": "Dollar Tree 'MISC $1.50' item (unknown product)",
+    "category": "general_merchandise",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "pop-up-sheets-75ct-mccormick": {
+    "name": "McCormick pop-up sheets, 75 ct (exact product unknown)",
+    "category": "household",
+    "brand": "McCormick",
+    "is_store_brand": false,
+    "size_value": 75,
+    "size_unit": "count"
+  },
+  "microfiber-cloth-super-soft-16x24in": {
+    "name": "Microfiber cloth, super soft, 16x24 in",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "mini-mitt-scent-pet": {
+    "name": "Mini mitt (receipt 'MINI MITT SENT & PET')",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "dishcloths-black-3ct": {
+    "name": "Dishcloths, black, 3 pack",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 3,
+    "size_unit": "count"
+  },
+  "kitchen-towel-waffle": {
+    "name": "Kitchen towel, waffle weave",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "dinner-plate-embossed-red": {
+    "name": "Dinner plate, embossed, red",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "laundry-detergent-104-5floz-arm-hammer": {
+    "name": "Arm & Hammer liquid laundry detergent, 104.5 fl oz (receipt 'DTRGNT OB')",
+    "category": "laundry_detergent",
+    "brand": "Arm & Hammer",
+    "is_store_brand": false,
+    "size_value": 104.5,
+    "size_unit": "fl_oz"
+  },
+  "essn-ds-30g-6ct": {
+    "name": "'ESSN DS 30G 6CT' (unknown item, 6 ct)",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 6,
+    "size_unit": "count"
+  },
+  "glasses-rocks-cairo-10-5oz-4ct": {
+    "name": "Rocks glasses, Cairo, clear, 10.5 oz, 4 pack",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 4,
+    "size_unit": "count"
+  },
+  "dish-soap-lemon-ajax": {
+    "name": "Ajax dish soap, lemon (receipt '7OZ'; could be 7 or 70 oz)",
+    "category": "dish_soap",
+    "brand": "Ajax",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "dust-pan-brush-set-scrub-buddies": {
+    "name": "Scrub Buddies dust pan & brush set",
+    "category": "household",
+    "brand": "Scrub Buddies",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "cleaning-wipes-multi-surface-30ct": {
+    "name": "Multi-surface cleaning wipes, 30 ct",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 30,
+    "size_unit": "count"
+  },
+  "pens-gel-retractable-2ct-alias": {
+    "name": "Alias retractable gel pens, 2 ct",
+    "category": "general_merchandise",
+    "brand": "Alias",
+    "is_store_brand": false,
+    "size_value": 2,
+    "size_unit": "count"
+  },
+  "cleaner-multi-purpose-antibac-lavender-48floz-fabuloso": {
+    "name": "Fabuloso antibacterial multi-purpose cleaner, lavender, 48 fl oz",
+    "category": "cleaning_supplies",
+    "brand": "Fabuloso",
+    "is_store_brand": false,
+    "size_value": 48,
+    "size_unit": "fl_oz"
+  },
+  "snack-2nd-layer-xxl": {
+    "name": "'2ND LAYER XXL' (a Frito-Lay snack per its barcode; exact product unknown)",
+    "category": "snacks",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "snacks-cheese-crunchy-cheetos": {
+    "name": "Cheetos Crunchy (size unknown)",
+    "category": "snacks",
+    "brand": "Cheetos",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "oil-canola-wesson": {
+    "name": "Wesson canola oil (size unknown)",
+    "category": "cooking_oil",
+    "brand": "Wesson",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "cheese-cheddar-store-brand": {
+    "name": "Cheddar cheese (store brand: Lucerne; form and size unknown)",
+    "category": "cheese",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "buns-hamburger-store-brand": {
+    "name": "Hamburger buns (store brand: Signature, size unknown)",
+    "category": "bread",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "chicken-thighs-rocky": {
+    "name": "Rocky chicken thighs (package; weight not printed)",
+    "category": "poultry",
+    "brand": "Rocky",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "beef-patties-ground-sirloin-store-brand": {
+    "name": "Ground sirloin patties (store brand: Signature; size unknown)",
+    "category": "meat",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "chicken-drumsticks": {
+    "name": "Chicken drumsticks (package; weight not printed)",
+    "category": "poultry",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "deli-natural-choice-roast-hormel": {
+    "name": "Hormel Natural Choice deli roast ('CH ROAST': chicken or roast; size unknown)",
+    "category": "deli",
+    "brand": "Hormel Natural Choice",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "onions-red": {
+    "name": "Onions, red",
+    "category": "produce_vegetables",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "lettuce-romaine": {
+    "name": "Romaine lettuce (sold each)",
+    "category": "produce_vegetables",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "tomatoes-hothouse": {
+    "name": "Tomatoes, hothouse",
+    "category": "produce_vegetables",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "milk-whole-store-brand": {
+    "name": "Milk, whole / vitamin D (store brand: Lucerne; size unknown)",
+    "category": "milk",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "peppers-bell-green": {
+    "name": "Bell peppers, green (sold each)",
+    "category": "produce_vegetables",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "tomatoes-roma": {
+    "name": "Tomatoes, Roma",
+    "category": "produce_vegetables",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "zucchini-baby": {
+    "name": "Zucchini, baby green",
+    "category": "produce_vegetables",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "bananas-organic": {
+    "name": "Bananas, organic",
+    "category": "produce_fruit",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "peppers-bell-mixed-naturesweet": {
+    "name": "Mixed bell peppers, package (receipt 'NS MIXED BL PEPPER'; NS probably NatureSweet; size unknown)",
+    "category": "produce_vegetables",
+    "brand": "NatureSweet",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "hot-bar": {
+    "name": "Hot bar (prepared food, by weight)",
+    "category": "deli",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "flowers-bouquet": {
+    "name": "Flower bouquet (receipt 'ELFLWR WHOLE BQT')",
+    "category": "flowers",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "sweet-petites-store-brand": {
+    "name": "Whole Foods 'Sweet Petites', '20 for 35' deal (untaxed food; exact product unknown)",
+    "category": "snacks",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
   }
 }

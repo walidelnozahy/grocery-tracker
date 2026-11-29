@@ -45,7 +45,13 @@
     "home": "count",
     "general_merchandise": "count",
     "spices": "oz",
-    "clothing": "count"
+    "clothing": "count",
+    "household": "count",
+    "cleaning_supplies": "fl_oz",
+    "personal_care": "fl_oz",
+    "baking": "oz",
+    "beverages": "fl_oz",
+    "flowers": "count"
   },
   "bases": {
     "fl_oz":      { "dimension": "volume", "base_amount": 1,   "label": "fl oz" },

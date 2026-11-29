@@ -1,4 +1,11 @@
 date,store_chain,store_name,product_key,product_name,category,brand,is_store_brand,quantity,price_paid,regular_price,on_sale,unit_price,unit_price_basis,receipt_id
+2026-11-05,safeway,Safeway - San Ramon,milk-whole-store-brand,"Milk, whole / vitamin D (store brand: Lucerne; size unknown)",milk,,true,1,3.99,3.99,false,,fl_oz,2026-11-05_safeway_1334
+2026-11-05,safeway,Safeway - San Ramon,chicken-drumsticks,Chicken drumsticks (package; weight not printed),poultry,,false,1,5.48,5.48,false,,lb,2026-11-05_safeway_1334
+2026-11-05,safeway,Safeway - San Ramon,peppers-bell-green,"Bell peppers, green (sold each)",produce_vegetables,,false,2,2.50,2.98,true,,lb,2026-11-05_safeway_1334
+2026-11-05,safeway,Safeway - San Ramon,tomatoes-roma,"Tomatoes, Roma",produce_vegetables,,false,1.31,3.92,3.92,false,2.9924,lb,2026-11-05_safeway_1334
+2026-11-05,safeway,Safeway - San Ramon,zucchini-baby,"Zucchini, baby green",produce_vegetables,,false,0.41,3.69,3.69,false,9.0000,lb,2026-11-05_safeway_1334
+2026-11-05,safeway,Safeway - San Ramon,bananas-organic,"Bananas, organic",produce_fruit,,false,1.37,1.63,1.63,false,1.1898,lb,2026-11-05_safeway_1334
+2026-11-05,safeway,Safeway - San Ramon,peppers-bell-mixed-naturesweet,"Mixed bell peppers, package (receipt 'NS MIXED BL PEPPER'; NS probably NatureSweet; size unknown)",produce_vegetables,NatureSweet,false,1,4.99,4.99,false,,lb,2026-11-05_safeway_1334
 2026-11-12,walmart,Walmart - Pleasanton,paprika-store-brand,"Paprika, Great Value (store brand, size unknown)",spices,,true,1,1.06,1.06,false,,oz,2026-11-12_walmart_1327
 2026-11-12,walmart,Walmart - Pleasanton,butter-dish-embossed-better-homes-gardens,"Butter dish, embossed, Better Homes & Gardens (best reading of 'BHG EMB BUTR')",home,Better Homes & Gardens,false,1,8.86,8.86,false,8.8600,count,2026-11-12_walmart_1327
 2026-11-12,walmart,Walmart - Pleasanton,onion-powder-store-brand,"Onion powder, Great Value (store brand, size unknown)",spices,,true,1,1.06,1.06,false,,oz,2026-11-12_walmart_1327
@@ -14,6 +21,73 @@ date,store_chain,store_name,product_key,product_name,category,brand,is_store_bra
 2026-11-12,walmart,Walmart - Pleasanton,shoes-mens,Men's shoes (brand and model unknown),clothing,,false,1,30.98,30.98,false,30.9800,count,2026-11-12_walmart_1327
 2026-11-12,walmart,Walmart - Pleasanton,chips-dip-flavor-pringles,Pringles 'dip' flavored chips (flavor and can size unknown),snacks,Pringles,false,1,2.27,2.27,false,,oz,2026-11-12_walmart_1327
 2026-11-12,walmart,Walmart - Pleasanton,chips-dip-flavor-pringles,Pringles 'dip' flavored chips (flavor and can size unknown),snacks,Pringles,false,1,2.27,2.27,false,,oz,2026-11-12_walmart_1327
+2026-11-16,safeway,Safeway - Orinda,snack-2nd-layer-xxl,'2ND LAYER XXL' (a Frito-Lay snack per its barcode; exact product unknown),snacks,,false,1,5.49,5.49,false,,oz,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,snacks-cheese-crunchy-cheetos,Cheetos Crunchy (size unknown),snacks,Cheetos,false,1,5.49,5.49,false,,oz,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,oil-canola-wesson,Wesson canola oil (size unknown),cooking_oil,Wesson,false,1,5.49,8.99,true,,fl_oz,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,cheese-cheddar-store-brand,Cheddar cheese (store brand: Lucerne; form and size unknown),cheese,,true,1,3.99,4.49,true,,oz,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,buns-hamburger-store-brand,"Hamburger buns (store brand: Signature, size unknown)",bread,,true,1,4.99,4.99,false,,oz,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,chicken-thighs-rocky,Rocky chicken thighs (package; weight not printed),poultry,Rocky,false,1,7.09,7.09,false,,lb,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,beef-patties-ground-sirloin-store-brand,Ground sirloin patties (store brand: Signature; size unknown),meat,,true,1,13.99,13.99,false,,lb,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,chicken-drumsticks,Chicken drumsticks (package; weight not printed),poultry,,false,1,6.49,6.49,false,,lb,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,deli-natural-choice-roast-hormel,Hormel Natural Choice deli roast ('CH ROAST': chicken or roast; size unknown),deli,Hormel Natural Choice,false,1,3.49,5.99,true,,oz,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,onions-red,"Onions, red",produce_vegetables,,false,0.92,2.47,2.47,false,2.6848,lb,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,lettuce-romaine,Romaine lettuce (sold each),produce_vegetables,,false,1,2.99,2.99,false,,lb,2026-11-16_safeway_1414
+2026-11-16,safeway,Safeway - Orinda,tomatoes-hothouse,"Tomatoes, hothouse",produce_vegetables,,false,0.66,2.63,2.63,false,3.9848,lb,2026-11-16_safeway_1414
+2026-11-19,dollar-tree,Dollar Tree - Livermore,food-storage-bags-variety-168ct-sure-fresh,"Food storage bags, variety, 168 ct (Sure Fresh; receipt 'SFRSH')",household,Sure Fresh,false,1,5.00,5.00,false,0.0298,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,candy-gummy-bears-gold-4oz-haribo,"Haribo Goldbears gummy bears, 4 oz bag",snacks,Haribo,false,1,1.25,1.25,false,0.3125,oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,candy-gummy-bears-gold-4oz-haribo,"Haribo Goldbears gummy bears, 4 oz bag",snacks,Haribo,false,1,1.25,1.25,false,0.3125,oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,fabric-softener-april-fresh-44floz-downy,"Downy liquid fabric softener, April Fresh, 44 fl oz",laundry_detergent,Downy,false,1,5.00,5.00,false,0.1136,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,bathroom-cleaner-foam-bleach-32floz,"Foam bathroom cleaner with bleach, 32 fl oz",cleaning_supplies,,false,1,1.50,1.50,false,0.0469,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,kitchen-cleaner-spray-bleach-24floz-comet,"Comet kitchen spray with bleach, 24 fl oz",cleaning_supplies,Comet,false,1,1.50,1.50,false,0.0625,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,shampoo-blue-volume-28floz-lotus,"Lotus Blue volume shampoo, 28 fl oz",personal_care,Lotus,false,1,3.00,3.00,false,0.1071,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,body-wash-watermelon-mojito-24floz,"Body wash, watermelon mojito, 24 fl oz (receipt 'PS BODY ... BW')",personal_care,,false,1,1.25,1.25,false,0.0521,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,cleaner-all-purpose-trigger-32floz-scrub-free,"Scrub Free all-purpose cleaner, trigger spray, 32 fl oz",cleaning_supplies,Scrub Free,false,1,3.00,3.00,false,0.0938,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,sponges-non-scratch-3ct-scrub-buddies,"Scrub Buddies non-scratch sponges, 3 pack",household,Scrub Buddies,false,1,1.50,1.50,false,0.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,scourer-mini-handle-scrub-buddies,Scrub Buddies scourer with mini handle,household,Scrub Buddies,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,scourer-mini-handle-scrub-buddies,Scrub Buddies scourer with mini handle,household,Scrub Buddies,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,toilet-bowl-freshener-tabs-2ct,"Toilet bowl freshener tabs, 2 ct",household,,false,1,1.50,1.50,false,0.7500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,cleaning-towels-microfiber-2ct,"Microfiber cleaning towels, 2 pack",household,,false,1,1.50,1.50,false,0.7500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,cleaning-cloths-white-2ct,"Cleaning cloths, white, 2 pack",household,,false,1,1.50,1.50,false,0.7500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,cleaning-cloths-white-2ct,"Cleaning cloths, white, 2 pack",household,,false,1,1.50,1.50,false,0.7500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,essn-flex-ds-mint-13g-7ct,"'ESSN FLEX DS 13G MINT 7CT' (unknown mint item, 7 ct)",household,,false,1,1.50,1.50,false,0.2143,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,glass-cooler-smoke-classic-19oz,"Drinking glass, 'Smoke Classic Cooler', 19.25 oz",household,,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,hand-soap-milk-honey-16floz,"Hand soap, milk & honey, 16 fl oz (receipt 'SPAS')",personal_care,,false,1,1.25,1.25,false,0.0781,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,toilet-bowl-cleaner-lavender-lysol,"Lysol toilet bowl cleaner, lavender (1 bottle, size not printed)",cleaning_supplies,Lysol,false,1,1.50,1.50,false,,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,scrubbers-stainless-steel-2ct-brillo,"Brillo stainless steel scrubbers, 2 pack",household,Brillo,false,1,1.50,1.50,false,0.7500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,laundry-detergent-pods-fresh-24ct-arm-hammer,"Arm & Hammer laundry detergent unit-dose pods, Fresh, 24 ct",laundry_detergent,Arm & Hammer,false,1,5.00,5.00,false,,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,paper-towels-premium-96-sheets,"Paper towels, premium, 96 sheets (receipt 'PB PRMIUM ... NBE 96CT')",paper_towels,,false,1,1.50,1.50,false,1.5625,100_sheets,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,window-cleaner-40floz,"Window cleaner, 40 fl oz (receipt 'BNS WINDOW CLEANER 40Z')",cleaning_supplies,,false,1,1.50,1.50,false,0.0375,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,bath-glove-and-pad-assorted,"Bath glove & pad, assorted (receipt '... AST ELVTD')",household,,false,1,1.25,1.25,false,1.2500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,bath-sponge-set-2ct,"Bath sponge set, 2 pack",household,,false,1,1.25,1.25,false,0.6250,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,hand-soap-coastal-cedar-16floz,"Liquid hand soap, coastal cedar, 16 fl oz (receipt 'DH LHS')",personal_care,,false,1,1.25,1.25,false,0.0781,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,toilet-cleaner-pink-power-14-5floz,"Toilet cleaner, Pink Power, 14.5 fl oz",cleaning_supplies,,false,1,1.50,1.50,false,0.1034,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,toilet-brush-with-holder-scrub-buddies,Scrub Buddies toilet bowl brush with holder,household,Scrub Buddies,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,toilet-bowl-cleaner-bleach-2-5oz,"Toilet bowl cleaner with bleach, 2.5 oz",cleaning_supplies,,false,1,1.50,1.50,false,,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,toilet-bowl-cleaner-alt-fresh-lysol,"Lysol toilet bowl cleaner, 'ALT FRESH' scent (1 bottle, size not printed)",cleaning_supplies,Lysol,false,1,1.50,1.50,false,,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,dollar-tree-misc-unknown,Dollar Tree 'MISC $1.50' item (unknown product),general_merchandise,,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,pop-up-sheets-75ct-mccormick,"McCormick pop-up sheets, 75 ct (exact product unknown)",household,McCormick,false,1,5.00,5.00,false,0.0667,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,microfiber-cloth-super-soft-16x24in,"Microfiber cloth, super soft, 16x24 in",household,,false,1,1.75,1.75,false,1.7500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,mini-mitt-scent-pet,Mini mitt (receipt 'MINI MITT SENT & PET'),household,,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,dishcloths-black-3ct,"Dishcloths, black, 3 pack",household,,false,1,1.50,1.50,false,0.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,kitchen-towel-waffle,"Kitchen towel, waffle weave",household,,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,glass-cooler-smoke-classic-19oz,"Drinking glass, 'Smoke Classic Cooler', 19.25 oz",household,,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,dinner-plate-embossed-red,"Dinner plate, embossed, red",household,,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,dinner-plate-embossed-red,"Dinner plate, embossed, red",household,,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,laundry-detergent-104-5floz-arm-hammer,"Arm & Hammer liquid laundry detergent, 104.5 fl oz (receipt 'DTRGNT OB')",laundry_detergent,Arm & Hammer,false,1,10.00,10.00,false,0.0957,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,essn-ds-30g-6ct,"'ESSN DS 30G 6CT' (unknown item, 6 ct)",household,,false,1,1.50,1.50,false,0.2500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,glasses-rocks-cairo-10-5oz-4ct,"Rocks glasses, Cairo, clear, 10.5 oz, 4 pack",household,,false,1,5.00,5.00,false,1.2500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,dish-soap-lemon-ajax,"Ajax dish soap, lemon (receipt '7OZ'; could be 7 or 70 oz)",dish_soap,Ajax,false,1,5.00,5.00,false,,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,dust-pan-brush-set-scrub-buddies,Scrub Buddies dust pan & brush set,household,Scrub Buddies,false,1,1.50,1.50,false,1.5000,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,cleaning-wipes-multi-surface-30ct,"Multi-surface cleaning wipes, 30 ct",household,,false,1,1.50,1.50,false,0.0500,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,pens-gel-retractable-2ct-alias,"Alias retractable gel pens, 2 ct",general_merchandise,Alias,false,1,1.25,1.25,false,0.6250,count,2026-11-19_dollar-tree_1549
+2026-11-19,dollar-tree,Dollar Tree - Livermore,cleaner-multi-purpose-antibac-lavender-48floz-fabuloso,"Fabuloso antibacterial multi-purpose cleaner, lavender, 48 fl oz",cleaning_supplies,Fabuloso,false,1,5.00,5.00,false,0.1042,fl_oz,2026-11-19_dollar-tree_1549
+2026-11-19,target,Target - Oakland-Emeryville,top-universal-thread,"Top, Universal Thread (receipt: 'UT-Tops')",clothing,Universal Thread,false,1,21.00,35.00,true,21.0000,count,2026-11-19_target_1927
+2026-11-19,target,Target - Oakland-Emeryville,sweater-universal-thread,"Sweater, Universal Thread (receipt: 'UT-Sweater')",clothing,Universal Thread,false,1,18.00,30.00,true,18.0000,count,2026-11-19_target_1927
+2026-11-19,target,Target - Oakland-Emeryville,sweater-a-new-day,"Sweater, A New Day (receipt: 'AND-Sweater')",clothing,A New Day,false,1,45.00,45.00,false,45.0000,count,2026-11-19_target_1927
+2026-11-19,target,Target - Oakland-Emeryville,water-smartwater,Smartwater (size unknown),water,Smartwater,false,1,2.99,2.99,false,,fl_oz,2026-11-19_target_1927
+2026-11-19,target,Target - Oakland-Emeryville,chips-doritos,Doritos (flavor and size unknown),snacks,Doritos,false,1,2.79,2.79,false,,oz,2026-11-19_target_1927
+2026-11-19,target,Target - Oakland-Emeryville,room-essentials-item,Room Essentials home item (exact product unknown),home,Room Essentials,false,1,12.00,12.00,false,12.0000,count,2026-11-19_target_1927
+2026-11-19,target,Target - Oakland-Emeryville,room-essentials-item,Room Essentials home item (exact product unknown),home,Room Essentials,false,1,12.00,12.00,false,12.0000,count,2026-11-19_target_1927
 2026-11-20,walmart,Walmart - Pleasanton,milk-flavored-ready-to-drink-nesquik,Nesquik ready-to-drink flavored milk (flavor and size unknown),milk,Nesquik,false,1,1.48,1.48,false,,fl_oz,2026-11-20_walmart_1321
 2026-11-20,walmart,Walmart - Pleasanton,milk-store-brand,"Milk, Walmart store brand (type and size unknown)",milk,,true,1,3.17,3.17,false,,fl_oz,2026-11-20_walmart_1321
 2026-11-20,walmart,Walmart - Pleasanton,blanket-mainstays,"Blanket, Mainstays (receipt says 'T': probably twin, maybe throw)",home,Mainstays,false,1,23.94,23.94,false,23.9400,count,2026-11-20_walmart_1321
@@ -22,3 +96,24 @@ date,store_chain,store_name,product_key,product_name,category,brand,is_store_bra
 2026-11-20,walmart,Walmart - Pleasanton,candy-chocolate-checkout-unknown,Chocolate candy from the checkout lane (exact product unknown),snacks,,false,1,1.57,1.57,false,,oz,2026-11-20_walmart_1321
 2026-11-20,walmart,Walmart - Pleasanton,candy-wafer-bar-kinder-bueno,Kinder Bueno wafer bar,snacks,Kinder,false,1,1.27,1.27,false,,oz,2026-11-20_walmart_1321
 2026-11-20,walmart,Walmart - Pleasanton,walmart-site-merch-unknown,Walmart 'SITE MERCH' item (unknown product),general_merchandise,,false,1,19.98,19.98,false,19.9800,count,2026-11-20_walmart_1321
+2026-11-21,target,Target - San Ramon,tights-a-new-day,"Tights, A New Day (receipt: 'AND TIGHTS')",clothing,A New Day,false,1,6.00,10.00,true,6.0000,count,2026-11-21_target_1732
+2026-11-21,target,Target - San Ramon,tights-a-new-day,"Tights, A New Day (receipt: 'AND TIGHTS')",clothing,A New Day,false,1,7.20,12.00,true,7.2000,count,2026-11-21_target_1732
+2026-11-21,trader-joes,Trader Joe's - San Ramon,beverage-fathers-brewing-american,"'Fathers Brewing American' (one bottle/can with deposit, taxed; probably beer)",beverages,Fathers Brewing,false,1,2.00,2.00,false,,fl_oz,2026-11-21_trader-joes_1713
+2026-11-21,trader-joes,Trader Joe's - San Ramon,potatoes-dutch-yellow,"Potatoes, Dutch yellow, bag (receipt says '3', maybe 3 lb; not confirmed)",produce_vegetables,,false,1,5.99,5.99,false,,lb,2026-11-21_trader-joes_1713
+2026-11-21,trader-joes,Trader Joe's - San Ramon,chicken-spatchcocked-lemon-store-brand,"Chicken, spatchcocked, lemon (store brand; priced per package, weight not printed)",poultry,,true,1,18.63,18.63,false,,lb,2026-11-21_trader-joes_1713
+2026-11-21,trader-joes,Trader Joe's - San Ramon,onions-yellow-jumbo,"Onions, yellow, jumbo (sold each)",produce_vegetables,,false,2,1.98,1.98,false,,lb,2026-11-21_trader-joes_1713
+2026-11-23,ross,Ross - Emeryville,item-18x30-classic-point,"Ross '18X30 CLASSIC POIN' (an 18x30 in item, probably a rug or bath mat)",home,,false,1,8.99,8.99,false,8.9900,count,2026-11-23_ross_1300
+2026-11-23,ross,Ross - Emeryville,item-sf-white-gray-ext-tu,"Ross '&sf wht/gry ext tu' (white/gray item, unknown)",general_merchandise,,false,1,6.99,6.99,false,6.9900,count,2026-11-23_ross_1300
+2026-11-23,ross,Ross - Emeryville,item-10-bd-black-light-gray,"Ross '& 10 bd blk/lt gr' (black/light gray item, unknown)",general_merchandise,,false,1,12.99,12.99,false,12.9900,count,2026-11-23_ross_1300
+2026-11-23,trader-joes,Trader Joe's - San Ramon,chicken-spatchcocked-lemon-store-brand,"Chicken, spatchcocked, lemon (store brand; priced per package, weight not printed)",poultry,,true,1,19.35,19.35,false,,lb,2026-11-23_trader-joes_2027
+2026-11-23,trader-joes,Trader Joe's - San Ramon,pasta-sauce-marinara-tomato-basil-store-brand,"Pasta sauce, tomato basil marinara (store brand, size unknown)",pasta_sauce,,true,1,1.99,1.99,false,,oz,2026-11-23_trader-joes_2027
+2026-11-25,trader-joes,Trader Joe's - San Ramon,milk-organic-half-gallon-store-brand,"Milk, organic, half gallon (store brand; whole/2% not printed)",milk,,true,1,4.49,4.49,false,0.0702,fl_oz,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,eggs-large-organic-brown-store-brand,"Eggs, large, organic, brown (store brand, count unknown)",eggs,,true,1,4.99,4.99,false,,count,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,chocolate-dark-3-pack-store-brand,"Dark chocolate, 3 pack (store brand, size unknown)",snacks,,true,1,2.99,2.99,false,,oz,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,sugar-cane-organic-store-brand,"Sugar, organic cane (store brand, size unknown)",sugar,,true,1,4.49,4.49,false,,lb,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,flour-all-purpose-unbleached-store-brand,"Flour, unbleached all purpose (store brand, size unknown)",flour,,true,1,2.99,2.99,false,,lb,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,madeleines-store-brand,"Madeleines (store brand, size unknown)",snacks,,true,1,3.29,3.29,false,,oz,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,madeleines-store-brand,"Madeleines (store brand, size unknown)",snacks,,true,1,3.29,3.29,false,,oz,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,cocoa-powder-unsweetened-store-brand,"Cocoa powder, unsweetened (store brand, size unknown)",baking,,true,1,3.49,3.49,false,,oz,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,vanilla-paste-bourbon-store-brand,"Vanilla paste, bourbon (store brand; receipt ends in '4', size not confirmed)",baking,,true,1,4.99,4.99,false,,oz,2026-11-25_trader-joes_1954
+2026-11-25,trader-joes,Trader Joe's - San Ramon,baking-powder-store-brand,"Baking powder (store brand, size unknown)",baking,,true,1,1.99,1.99,false,,oz,2026-11-25_trader-joes_1954

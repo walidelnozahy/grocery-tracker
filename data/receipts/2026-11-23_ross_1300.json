@@ -1,0 +1,68 @@
+{
+  "id": "2026-11-23_ross_1300",
+  "store": {
+    "chain": "ross",
+    "name": "Ross - Emeryville",
+    "address": null,
+    "city": "Emeryville, CA"
+  },
+  "date": "2026-11-23",
+  "time": "13:00",
+  "subtotal": 28.97,
+  "tax": 3.03,
+  "total": 32.0,
+  "payment_type": "card",
+  "image_path": "receipts/2026/2026-11-23_ross_1300.jpg",
+  "parsed_at": "2026-11-29T01:40:40Z",
+  "notes": "Tax 10.5% (rounded per item). Store descriptions are cryptic; best readings recorded.",
+  "items": [
+    {
+      "line_no": 1,
+      "receipt_text": "18X30 CLASSIC POIN",
+      "item_code": "402009014291",
+      "product_key": "item-18x30-classic-point",
+      "quantity": 1,
+      "unit_of_sale": "each",
+      "price_paid": 8.99,
+      "regular_price": 8.99,
+      "discount": 0.0,
+      "on_sale": false,
+      "weighed": false,
+      "confidence": "low",
+      "needs_review": false,
+      "review_note": "Best reading: an 18x30 in item, probably a rug or bath mat."
+    },
+    {
+      "line_no": 2,
+      "receipt_text": "&sf wht/gry ext tu",
+      "item_code": "400309629924",
+      "product_key": "item-sf-white-gray-ext-tu",
+      "quantity": 1,
+      "unit_of_sale": "each",
+      "price_paid": 6.99,
+      "regular_price": 6.99,
+      "discount": 0.0,
+      "on_sale": false,
+      "weighed": false,
+      "confidence": "low",
+      "needs_review": false,
+      "review_note": "Best reading: white/gray item; description unclear."
+    },
+    {
+      "line_no": 3,
+      "receipt_text": "& 10 bd blk/lt gr",
+      "item_code": "400309842859",
+      "product_key": "item-10-bd-black-light-gray",
+      "quantity": 1,
+      "unit_of_sale": "each",
+      "price_paid": 12.99,
+      "regular_price": 12.99,
+      "discount": 0.0,
+      "on_sale": false,
+      "weighed": false,
+      "confidence": "low",
+      "needs_review": false,
+      "review_note": "Best reading: black/light gray item; description unclear."
+    }
+  ]
+}
