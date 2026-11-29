@@ -239,5 +239,69 @@
     "is_store_brand": false,
     "size_value": 1,
     "size_unit": "count"
+  },
+  "milk-flavored-ready-to-drink-nesquik": {
+    "name": "Nesquik ready-to-drink flavored milk (flavor and size unknown)",
+    "category": "milk",
+    "brand": "Nesquik",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "milk-store-brand": {
+    "name": "Milk, Walmart store brand (type and size unknown)",
+    "category": "milk",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "blanket-mainstays": {
+    "name": "Blanket, Mainstays (receipt says 'T': probably twin, maybe throw)",
+    "category": "home",
+    "brand": "Mainstays",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "bedding-bed-in-a-bag-mainstays": {
+    "name": "Bed-in-a-bag bedding set, Mainstays (bed size unknown)",
+    "category": "home",
+    "brand": "Mainstays",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "chips-cheddar-cheese-pringles": {
+    "name": "Pringles Cheddar Cheese (can size unknown)",
+    "category": "snacks",
+    "brand": "Pringles",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "candy-chocolate-checkout-unknown": {
+    "name": "Chocolate candy from the checkout lane (exact product unknown)",
+    "category": "snacks",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "candy-wafer-bar-kinder-bueno": {
+    "name": "Kinder Bueno wafer bar",
+    "category": "snacks",
+    "brand": "Kinder",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "walmart-site-merch-unknown": {
+    "name": "Walmart 'SITE MERCH' item (unknown product)",
+    "category": "general_merchandise",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
   }
 }

@@ -11,6 +11,14 @@
   },
   "walmart": {
     "75 SAMSUNG M70 TV": "tv-75in-samsung-m70",
-    "85 VIZIO 4K QLED TV": "tv-85in-vizio-4k-qled"
+    "85 VIZIO 4K QLED TV": "tv-85in-vizio-4k-qled",
+    "NESQ RTD AS": "milk-flavored-ready-to-drink-nesquik",
+    "MILK": "milk-store-brand",
+    "MS BLANKET T": "blanket-mainstays",
+    "MS BNB": "bedding-bed-in-a-bag-mainstays",
+    "PRG CHED CHS": "chips-cheddar-cheese-pringles",
+    "CHOC CHECKOU": "candy-chocolate-checkout-unknown",
+    "K BUENO": "candy-wafer-bar-kinder-bueno",
+    "SITE MERCH": "walmart-site-merch-unknown"
   }
 }

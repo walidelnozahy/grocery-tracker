@@ -41,7 +41,9 @@
     "dish_soap": "fl_oz",
     "laundry_detergent": "fl_oz",
     "tvs": "count",
-    "electronics": "count"
+    "electronics": "count",
+    "home": "count",
+    "general_merchandise": "count"
   },
   "bases": {
     "fl_oz":      { "dimension": "volume", "base_amount": 1,   "label": "fl oz" },
