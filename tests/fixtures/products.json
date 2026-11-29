@@ -37,7 +37,10 @@
     "brand": null,
     "is_store_brand": true,
     "size_value": 16,
-    "size_unit": "oz"
+    "size_unit": "oz",
+    "barcodes": [
+      "055566677788"
+    ]
   },
   "peanut-butter-creamy-16oz-store-brand": {
     "name": "Peanut butter, creamy, 16 oz (store brand)",

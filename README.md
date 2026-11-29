@@ -22,6 +22,10 @@ In a Claude Code cloud session on this repo:
   *"Show my egg price history."*
 - **Ask anything else about your history:** *"How much did I spend in October?"*,
   *"List everything I bought at Aldi"*, *"Chart my weekly grocery spending."*
+- **Find a receipt for a return:** send a photo of the product's barcode and ask *"Which receipt is
+  this on?"* Claude reads the number, finds when and where you bought it, how many and what you
+  paid, and sends you the receipt photo. This works because the item numbers printed on receipts
+  are recorded. Stores that don't print barcodes are matched by product name instead.
 - **Fix mistakes:** *"Line 3 on the Kroger receipt from Nov 8 was oat milk, not 2% milk."*
 - **Fill in sizes:** *"The store-brand bread I buy is 20 oz."*
 
@@ -35,6 +39,8 @@ python scripts/build_ledger.py              # rebuild data/items.csv and data/pr
 python scripts/cheapest.py milk             # cheapest regular and sale price, per store
 python scripts/cheapest.py milk --any-brand # compare every product in the category by unit price
 python scripts/cheapest.py eggs --history   # every purchase, newest first
+python scripts/find_receipt.py 012345678905         # which receipt has this barcode?
+python scripts/find_receipt.py --text "paper towels" # or search by name
 python -m pytest -q                         # run the tests
 ```
 

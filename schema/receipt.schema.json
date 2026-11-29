@@ -84,9 +84,14 @@
           "minimum": 1
         },
         "receipt_text": {
-          "description": "Item description exactly as printed (without item/UPC codes or the price column).",
+          "description": "Item description exactly as printed (without item/UPC codes, which go in item_code, or the price column).",
           "type": "string",
           "minLength": 1
+        },
+        "item_code": {
+          "description": "The item number / barcode number printed on this line (UPC, store item #), digits as printed. null if none is printed. Used to find the receipt again from a product's barcode, e.g. for a return. Not personal data.",
+          "type": ["string", "null"],
+          "pattern": "^[A-Za-z0-9-]{1,20}$"
         },
         "product_key": {
           "description": "Key into products.json. null only for non-product lines (bag fee, bottle deposit, whole-order coupon).",

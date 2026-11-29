@@ -55,6 +55,9 @@ def privacy_problems(receipt):
     problems = []
     for path, text in walk_strings(receipt):
         for label, pattern in PRIVACY_PATTERNS:
+            # A product barcode (item_code) is long digits too, but it is not a card number.
+            if label == "card number" and path.endswith(".item_code"):
+                continue
             if pattern.search(text):
                 problems.append(f"PRIVACY: {path} looks like it contains a {label}. Remove it.")
     return problems
@@ -71,9 +74,14 @@ def check_shared_data(products, aliases, unit_basis):
         for field in ("name", "category", "brand", "is_store_brand", "size_value", "size_unit"):
             if field not in p:
                 errors.append(f"products.json: '{key}' is missing '{field}'")
-        unknown = set(p) - {"name", "category", "brand", "is_store_brand", "size_value", "size_unit", "model"}
+        unknown = set(p) - {"name", "category", "brand", "is_store_brand", "size_value", "size_unit",
+                            "model", "barcodes"}
         if unknown:
             errors.append(f"products.json: '{key}' has unknown field(s): {', '.join(sorted(unknown))}")
+        barcodes = p.get("barcodes", [])
+        if not isinstance(barcodes, list) or not all(
+                isinstance(b, str) and re.fullmatch(r"\d{6,14}", b) for b in barcodes):
+            errors.append(f"products.json: '{key}' barcodes must be a list of 6-14 digit strings")
         basis = unit_basis["categories"].get(p.get("category"))
         if basis is None:
             warnings.append(f"products.json: '{key}' has category '{p.get('category')}' "

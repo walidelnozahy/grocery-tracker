@@ -5,6 +5,7 @@ receipts into one flat list of purchase rows.
 """
 
 import json
+import re
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -58,6 +59,35 @@ def price_tag_files(paths):
     if not paths.price_tags_dir.exists():
         return []
     return sorted(paths.price_tags_dir.rglob("*.json"))
+
+
+# ---------------------------------------------------------------- barcodes / item codes
+
+def normalize_code(code):
+    """Keep only the digits and drop leading zeros: '0-12345-67890-5' -> '12345678905'.
+
+    The same barcode is often written with a different number of leading zeros
+    (UPC-A on the package vs EAN-13 vs what a receipt prints), so we ignore them.
+    """
+    digits = re.sub(r"\D", "", code or "")
+    return digits.lstrip("0")
+
+
+def codes_match(scanned, printed):
+    """How a scanned barcode matches a code printed on a receipt line.
+
+    Returns "exact", "check digit dropped" or None.
+    Many stores print the barcode WITHOUT its last digit (the check digit),
+    so '012345678905' on the package matches '01234567890' on the receipt.
+    """
+    a, b = normalize_code(scanned), normalize_code(printed)
+    if len(a) < 4 or len(b) < 4:
+        return None  # too short to compare safely
+    if a == b:
+        return "exact"
+    if len(a) >= 7 and (a[:-1] == b or b[:-1] == a):
+        return "check digit dropped"
+    return None
 
 
 # ---------------------------------------------------------------- units

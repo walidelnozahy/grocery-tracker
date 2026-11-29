@@ -34,6 +34,7 @@
     {
       "line_no": 2,
       "receipt_text": "BRANDX 2% HALF GAL",
+      "item_code": "01234567890",
       "product_key": "milk-2pct-half-gallon-brandx",
       "quantity": 1,
       "unit_of_sale": "each",

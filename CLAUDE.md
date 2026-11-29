@@ -18,7 +18,7 @@ The owner is not an expert: keep code simple and explain what you did in plain w
 | `data/receipts/` | One JSON per receipt, same base name as its photo | Yes |
 | `data/price_tags/` | One JSON per price-tag photo (can hold several tags) | Yes |
 | `data/aliases.json` | `{ "<chain>": { "<receipt_text>": "<product_key>" } }` | Yes |
-| `data/products.json` | `{ "<product_key>": { name, category, brand, is_store_brand, size_value, size_unit, model? } }` | Yes |
+| `data/products.json` | `{ "<product_key>": { name, category, brand, is_store_brand, size_value, size_unit, model?, barcodes? } }` | Yes |
 | `data/items.csv` | Purchases. **Generated** by `build_ledger.py` | **Never** |
 | `data/price_tags.csv` | Shelf prices seen. **Generated** by `build_ledger.py` | **Never** |
 | `config/unit_basis.json` | Category → comparison basis, plus the unit conversion table | Rarely |
@@ -28,6 +28,7 @@ The owner is not an expert: keep code simple and explain what you did in plain w
 | `scripts/validate.py` | Checks receipts and price tags (schema, totals, aliases, privacy) | |
 | `scripts/build_ledger.py` | Rebuilds `data/items.csv` and `data/price_tags.csv` | |
 | `scripts/cheapest.py` | Answers "where is X cheapest?" from receipts and price tags | |
+| `scripts/find_receipt.py` | Finds the receipt for a product from its barcode (for returns) | |
 | `scripts/common.py` | Shared helpers (loading, unit conversion) | |
 | `tests/` | pytest, with FAKE receipts and price tags in `tests/fixtures/` | |
 
@@ -80,6 +81,11 @@ See `schema/receipt.schema.json` for the exact shape. Key points:
 - `receipt_text`: the item description **as printed** (keep the store's abbreviations and
   spacing; leave out item/UPC codes, the price column and tax flags like `F`/`T`).
   This exact string is the alias key, so be consistent.
+- `item_code`: the item number / UPC printed on that line, digits exactly as printed
+  (e.g. `007874235186`), or `null` if none is printed. **Always record it when it's there**:
+  it's how the owner finds the receipt again from a product's barcode for a return (Workflow G).
+  Zoom in; these digits are small. If some digits are unreadable, record `null` and say so.
+  It's not personal data (validate.py doesn't treat it as a card number).
 - `product_key: null` is allowed **only** for lines that are not a product: bag fee, bottle
   deposit, or a whole-order coupon (e.g. "$5 off $50"; record it with a negative `price_paid`
   and `regular_price`, `discount: 0`). These lines count toward the subtotal but stay out of the ledger.
@@ -158,6 +164,31 @@ pillow-heif) and zoom/crop into small print rather than guessing.
 **Branch:** commit receipt ingestion directly to `main` and push, unless the owner says otherwise
 (this is the owner's explicit instruction and takes priority over a default "work on a feature
 branch" habit). Before committing, `git fetch origin main` and make sure you're on an up-to-date `main`.
+
+## Workflow G: "Which receipt is this on?" (barcode photo or number, usually for a return)
+
+The owner sends a photo of a product's barcode (or types the number) and wants to know when and
+where they bought it, and to get the receipt.
+
+1. Read the number printed under the barcode yourself (zoom in). It's usually 12 digits (UPC) or
+   13 (EAN). If a digit is unclear, say which and try the likely readings.
+2. `python scripts/find_receipt.py <digits>`. It matches the receipt lines' `item_code` (ignoring
+   leading zeros and a dropped last check digit, which many stores leave off), then products whose
+   `barcodes` (or a store item number alias `#123456`) match.
+3. No match? Many stores (e.g. Costco, Target) don't print the UPC on receipts. Work out the product
+   from the packaging in the photo (or ask the owner what it is) and run
+   `python scripts/find_receipt.py --text "<words>"`. Say clearly that this match is by product name,
+   not by barcode, so if they bought it more than once they should check which one.
+4. Answer with: the product, the **date** (and how many days ago, which matters for return windows),
+   the **store**, the **receipt id** and line, **how many** were bought and what was paid.
+   Then **send the receipt photo** (`receipts/YYYY/<id>.jpg`) to the owner as a file.
+   If it says `PHOTO NOT IN REPO`, say so.
+5. Once a barcode is confirmed for a product (matched, or the owner confirms), add it to that
+   product's `"barcodes": ["012345678905"]` in `products.json` (digits only, as on the package),
+   validate, and commit (`Add barcode: <product name>`). Next time it matches even at stores
+   whose receipts don't print barcodes. Don't add barcodes to store-brand products shared across
+   chains unless the barcode really is the same product (store brands differ per chain).
+6. Don't guess the store or date if nothing matches: say no receipt was found.
 
 ## Workflow F: "Here's a price tag" (photo of a shelf tag)
 
