@@ -187,3 +187,11 @@ def test_save_photo_info(tmp_path, capsys):
     save_photo.main([str(src), "--info"])
     out = capsys.readouterr().out
     assert "taken: 2026-11-09 16:06" in out and "gps location in photo: yes" in out
+
+
+def test_save_photo_product_kind(root, tmp_path, capsys):
+    src = make_photo(tmp_path / "label.jpg")
+    args = [str(src), "--kind", "product", "--chain", "target", "--date", "2026-11-30", "--time", "18:47", "--root", str(root)]
+    assert save_photo.main(args) == 0
+    assert (root / "product_photos" / "2026" / "2026-11-30_target_1847.jpg").exists()
+    assert "no JSON needed" in capsys.readouterr().out

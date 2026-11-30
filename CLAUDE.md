@@ -15,6 +15,7 @@ The owner is not an expert: keep code simple and explain what you did in plain w
 |---|---|---|
 | `receipts/YYYY/` | Receipt photos, named `YYYY-MM-DD_<chain>_HHMM.jpg` | Add only (via `save_photo.py`) |
 | `price_tags/YYYY/` | Shelf price-tag photos, same naming | Add only (via `save_photo.py`) |
+| `product_photos/YYYY/` | Any other photo the owner sends (product labels, packaging, care tags), same naming, no JSON | Add only (via `save_photo.py`) |
 | `data/receipts/` | One JSON per receipt, same base name as its photo | Yes |
 | `data/price_tags/` | One JSON per price-tag photo (can hold several tags) | Yes |
 | `data/aliases.json` | `{ "<chain>": { "<receipt_text>": "<product_key>" } }` | Yes |
@@ -109,12 +110,18 @@ This never applies to money that doesn't add up on a receipt: report the gap and
 
 ## Photos: always save through `save_photo.py`
 
+**Save every photo the owner sends, every time, even when they only ask a question about it**
+(owner's standing instruction). Receipt → `--kind receipt`, shelf price tag → `--kind price_tag`,
+anything else (product label, packaging, care tag) → `--kind product`. Then commit it.
+Every receipt photo must also get its JSON (Workflow A).
+
 Phone photos contain hidden metadata, **including the GPS location**. Never copy a photo into
 the repo directly. Use:
 ```
 python scripts/save_photo.py PHOTO --info        # when was it taken? (saves nothing)
 python scripts/save_photo.py PHOTO --kind receipt   --chain <slug> --date YYYY-MM-DD --time HH:MM
 python scripts/save_photo.py PHOTO --kind price_tag --chain <slug>   # date/time from the photo
+python scripts/save_photo.py PHOTO --kind product   --chain <slug>   # any other photo; no JSON
 ```
 It strips all metadata, turns the photo upright, converts HEIC to JPG, picks the standard file
 name (adding `_2` if taken), and prints the `id` to use for the JSON file.

@@ -1,4 +1,4 @@
-"""Save a receipt or price-tag photo into the repo, with private metadata removed.
+"""Save a receipt, price-tag or product photo into the repo, with private metadata removed.
 
 Phone photos carry hidden metadata, including the GPS location where they were
 taken. This script makes a clean copy for the repo:
@@ -13,6 +13,8 @@ Usage:
         -> date/time come from the photo itself
     python scripts/save_photo.py PHOTO --kind receipt --chain kroger --date 2026-11-08 --time 14:32
         -> for receipts, use the date/time PRINTED on the receipt
+    python scripts/save_photo.py PHOTO --kind product --chain target
+        -> any other photo (product label, packaging, care tag). No JSON file is needed.
 
 It prints the id to use for the JSON file (data/receipts/<id>.json or data/price_tags/<id>.json).
 """
@@ -37,6 +39,7 @@ MAX_SIDE = 3000  # pixels; plenty to read small print, keeps the repo small
 FOLDERS = {
     "receipt": ("receipts", "data/receipts"),
     "price_tag": ("price_tags", "data/price_tags"),
+    "product": ("product_photos", None),  # labels/packaging: photo only, no JSON
 }
 EXIF_DATETIME = 306            # DateTime
 EXIF_IFD = 0x8769              # Exif sub-section
@@ -73,7 +76,7 @@ def choose_id(paths, kind, date, chain, hhmm):
     while True:
         candidate = base if n == 1 else f"{base}_{n}"
         photo_taken = any((paths.root / photo_folder / date[:4]).glob(f"{candidate}.*"))
-        json_taken = (paths.root / json_folder / f"{candidate}.json").exists()
+        json_taken = bool(json_folder) and (paths.root / json_folder / f"{candidate}.json").exists()
         if not photo_taken and not json_taken:
             return candidate
         n += 1
@@ -124,7 +127,10 @@ def main(argv=None):
 
     print(f"id: {photo_id}")
     print(f"photo saved: {destination.relative_to(paths.root)}")
-    print(f"json goes in: {json_folder}/{photo_id}.json")
+    if json_folder:
+        print(f"json goes in: {json_folder}/{photo_id}.json")
+    else:
+        print("no JSON needed for a product photo.")
     print(f"date: {date}  time: {time}")
     print("metadata removed (GPS location, camera info)." if has_gps else "metadata removed.")
     return 0
