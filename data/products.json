@@ -1167,5 +1167,125 @@
     "is_store_brand": false,
     "size_value": null,
     "size_unit": null
+  },
+  "toy-f1-car-with-track": {
+    "name": "F1 race car toy with track (receipt 'F1 W/TRACK'; exact product unknown)",
+    "category": "general_merchandise",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "eggs-free-range-24ct-store-brand": {
+    "name": "Eggs, free range, 24 count / 2 dozen (store brand)",
+    "category": "eggs",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": 24,
+    "size_unit": "count"
+  },
+  "pasta-lupini-bean-brami": {
+    "name": "Brami lupini bean pasta (size unknown)",
+    "category": "pasta",
+    "brand": "Brami",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "cheese-pepper-jack": {
+    "name": "Pepper jack cheese (brand and size unknown)",
+    "category": "cheese",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "trash-bags-4gal-store-brand": {
+    "name": "Trash bags, 4 gallon (store brand, count unknown)",
+    "category": "household",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "hand-soap-softsoap": {
+    "name": "Softsoap liquid hand soap (size unknown)",
+    "category": "personal_care",
+    "brand": "Softsoap",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "shampoo-conditioner-2in1-head-shoulders": {
+    "name": "Head & Shoulders 2-in-1 shampoo + conditioner (size unknown)",
+    "category": "personal_care",
+    "brand": "Head & Shoulders",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "water-filter-pitcher-brita": {
+    "name": "Brita water filter pitcher",
+    "category": "household",
+    "brand": "Brita",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "toothpaste-3d-white-crest": {
+    "name": "Crest 3D White toothpaste (pack size unknown)",
+    "category": "personal_care",
+    "brand": "Crest",
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "croissants-butter-store-brand": {
+    "name": "Butter croissants (store brand, count unknown)",
+    "category": "bread",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
+  },
+  "mocha-freeze-food-court": {
+    "name": "Mocha freeze drink (Costco food court)",
+    "category": "beverages",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "pillow-king-microfiber-mainstays": {
+    "name": "Mainstays microfiber pillow, king (best reading of 'MS MFC K PLW')",
+    "category": "home",
+    "brand": "Mainstays",
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "bath-towel": {
+    "name": "Bath towel (brand unknown)",
+    "category": "home",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "bath-rug": {
+    "name": "Bath rug (brand unknown)",
+    "category": "home",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": 1,
+    "size_unit": "count"
+  },
+  "peas-carrots-store-brand": {
+    "name": "Peas & carrots (store brand; canned or frozen and size unknown)",
+    "category": "canned_goods",
+    "brand": null,
+    "is_store_brand": true,
+    "size_value": null,
+    "size_unit": null
   }
 }

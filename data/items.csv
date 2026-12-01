@@ -117,3 +117,26 @@ date,store_chain,store_name,product_key,product_name,category,brand,is_store_bra
 2026-11-25,trader-joes,Trader Joe's - San Ramon,cocoa-powder-unsweetened-store-brand,"Cocoa powder, unsweetened (store brand, size unknown)",baking,,true,1,3.49,3.49,false,,oz,2026-11-25_trader-joes_1954
 2026-11-25,trader-joes,Trader Joe's - San Ramon,vanilla-paste-bourbon-store-brand,"Vanilla paste, bourbon (store brand; receipt ends in '4', size not confirmed)",baking,,true,1,4.99,4.99,false,,oz,2026-11-25_trader-joes_1954
 2026-11-25,trader-joes,Trader Joe's - San Ramon,baking-powder-store-brand,"Baking powder (store brand, size unknown)",baking,,true,1,1.99,1.99,false,,oz,2026-11-25_trader-joes_1954
+2026-11-30,costco,Costco - Pleasanton,beef-ground-88-12,"Ground beef, 88/12",meat,,false,6.27,37.56,37.56,false,5.9904,lb,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,toy-f1-car-with-track,F1 race car toy with track (receipt 'F1 W/TRACK'; exact product unknown),general_merchandise,,false,1,19.97,19.97,false,19.9700,count,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,eggs-free-range-24ct-store-brand,"Eggs, free range, 24 count / 2 dozen (store brand)",eggs,,true,1,5.29,5.29,false,0.2204,count,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,shrimp-white-9-14-head-on,"Shrimp, white, 9/14, whole head-on",seafood,,false,3.14,18.81,18.81,false,5.9904,lb,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,pasta-lupini-bean-brami,Brami lupini bean pasta (size unknown),pasta,Brami,false,1,11.99,11.99,false,,oz,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,cheese-pepper-jack,Pepper jack cheese (brand and size unknown),cheese,,false,1,7.99,7.99,false,,oz,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,trash-bags-4gal-store-brand,"Trash bags, 4 gallon (store brand, count unknown)",household,,true,1,11.49,11.49,false,,count,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,hand-soap-softsoap,Softsoap liquid hand soap (size unknown),personal_care,Softsoap,false,1,8.99,11.99,true,,fl_oz,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,shampoo-conditioner-2in1-head-shoulders,Head & Shoulders 2-in-1 shampoo + conditioner (size unknown),personal_care,Head & Shoulders,false,1,10.49,14.99,true,,fl_oz,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,pesto-basil-22oz-store-brand,"Pesto, Italian basil, 22 oz jar (store brand)",pasta_sauce,,true,1,7.99,9.99,true,0.3632,oz,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,water-filter-pitcher-brita,Brita water filter pitcher,household,Brita,false,1,29.99,29.99,false,29.9900,count,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,milk-2pct-gallon-store-brand,"Milk, 2% reduced fat, 1 gallon (store brand)",milk,,true,1,7.35,7.35,false,0.0574,fl_oz,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,toothpaste-3d-white-crest,Crest 3D White toothpaste (pack size unknown),personal_care,Crest,false,1,12.99,16.99,true,,fl_oz,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,croissants-butter-store-brand,"Butter croissants (store brand, count unknown)",bread,,true,1,5.99,5.99,false,,oz,2026-11-30_costco_1347
+2026-11-30,costco,Costco - Pleasanton,mocha-freeze-food-court,Mocha freeze drink (Costco food court),beverages,,false,1,2.99,2.99,false,,fl_oz,2026-11-30_costco_1347
+2026-11-30,walmart,Walmart - Pleasanton,pillow-king-microfiber-mainstays,"Mainstays microfiber pillow, king (best reading of 'MS MFC K PLW')",home,Mainstays,false,1,12.96,12.96,false,12.9600,count,2026-11-30_walmart_1438
+2026-11-30,walmart,Walmart - Pleasanton,pillow-king-microfiber-mainstays,"Mainstays microfiber pillow, king (best reading of 'MS MFC K PLW')",home,Mainstays,false,1,12.96,12.96,false,12.9600,count,2026-11-30_walmart_1438
+2026-11-30,walmart,Walmart - Pleasanton,bath-towel,Bath towel (brand unknown),home,,false,1,9.58,9.58,false,9.5800,count,2026-11-30_walmart_1438
+2026-11-30,walmart,Walmart - Pleasanton,bath-towel,Bath towel (brand unknown),home,,false,1,8.96,8.96,false,8.9600,count,2026-11-30_walmart_1438
+2026-11-30,walmart,Walmart - Pleasanton,bath-rug,Bath rug (brand unknown),home,,false,1,20.24,20.24,false,20.2400,count,2026-11-30_walmart_1438
+2026-11-30,walmart,Walmart - Pleasanton,peas-carrots-store-brand,Peas & carrots (store brand; canned or frozen and size unknown),canned_goods,,true,1,0.98,0.98,false,,oz,2026-11-30_walmart_1438
+2026-11-30,walmart,Walmart - Pleasanton,peas-carrots-store-brand,Peas & carrots (store brand; canned or frozen and size unknown),canned_goods,,true,1,0.98,0.98,false,,oz,2026-11-30_walmart_1438
+2026-11-30,walmart,Walmart - Pleasanton,candy-wafer-bar-kinder-bueno,Kinder Bueno wafer bar,snacks,Kinder,false,1,5.76,5.76,false,,oz,2026-11-30_walmart_1438
