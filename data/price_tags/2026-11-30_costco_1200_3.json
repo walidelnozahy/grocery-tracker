@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-30_costco_1200_3",
+  "store": {
+    "chain": "costco",
+    "name": "Costco - Pleasanton",
+    "address": null,
+    "city": "Pleasanton"
+  },
+  "date": "2026-11-30",
+  "time": "12:00",
+  "image_path": "price_tags/2026/2026-11-30_costco_1200_3.jpg",
+  "parsed_at": "2026-12-01T03:18:52Z",
+  "notes": "Date from the owner (photo had no date); time unknown, 12:00 used as a placeholder. Store location 'Pleasanton' confirmed by the owner (also printed on the meat/seafood labels as 1341 - PLEASANTON). Mfr's Instant Rebate $4.00 off $19.99, expires 12/20/26. Limit 2. Tag shows 0.205 price per wash load (78 loads).",
+  "items": [
+    {
+      "line_no": 1,
+      "tag_text": "TIDE ADVANCED POWER HIGH EFFICIENCY W/ OXI 78 LOADS 138 OUNCES",
+      "product_key": "laundry-detergent-liquid-advanced-power-oxi-138floz-tide",
+      "price": 15.99,
+      "price_unit": "each",
+      "regular_price": 19.99,
+      "on_sale": true,
+      "sale_label": "Mfr's Instant Rebate",
+      "sale_ends": "2026-12-20",
+      "printed_unit_price": null,
+      "store_item_id": "3160440",
+      "confidence": "high",
+      "needs_review": false,
+      "review_note": null
+    }
+  ]
+}

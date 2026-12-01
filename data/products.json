@@ -1103,5 +1103,69 @@
     "is_store_brand": true,
     "size_value": null,
     "size_unit": null
+  },
+  "air-freshener-spray-variety-4ct-32-4oz-febreze": {
+    "name": "Febreze Air Mist air freshener spray, variety pack, 4 x 8.1 oz (32.4 oz total)",
+    "category": "air_freshener",
+    "brand": "Febreze",
+    "is_store_brand": false,
+    "size_value": 32.4,
+    "size_unit": "oz"
+  },
+  "laundry-detergent-pods-ultra-oxi-100ct-tide": {
+    "name": "Tide Ultra Oxi laundry detergent pods, 100 count",
+    "category": "laundry_pods",
+    "brand": "Tide",
+    "is_store_brand": false,
+    "size_value": 100,
+    "size_unit": "count"
+  },
+  "laundry-detergent-liquid-advanced-power-oxi-138floz-tide": {
+    "name": "Tide Advanced Power HE liquid laundry detergent with Oxi, 138 fl oz (78 loads)",
+    "category": "laundry_detergent",
+    "brand": "Tide",
+    "is_store_brand": false,
+    "size_value": 138,
+    "size_unit": "fl_oz"
+  },
+  "shrimp-white-u8-ez-peel": {
+    "name": "Shrimp, white, U-8, EZ peel (raw, shell on)",
+    "category": "seafood",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "shrimp-white-u15-ez-peel": {
+    "name": "Shrimp, white, U-15, EZ peel (raw, shell on)",
+    "category": "seafood",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "shrimp-white-9-14-head-on": {
+    "name": "Shrimp, white, 9/14, whole head-on",
+    "category": "seafood",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "tilapia-whole": {
+    "name": "Tilapia, whole, fresh",
+    "category": "seafood",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
+  },
+  "beef-ground-88-12": {
+    "name": "Ground beef, 88/12",
+    "category": "meat",
+    "brand": null,
+    "is_store_brand": false,
+    "size_value": null,
+    "size_unit": null
   }
 }

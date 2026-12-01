@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-30_costco_1200",
+  "store": {
+    "chain": "costco",
+    "name": "Costco - Pleasanton",
+    "address": null,
+    "city": "Pleasanton"
+  },
+  "date": "2026-11-30",
+  "time": "12:00",
+  "image_path": "price_tags/2026/2026-11-30_costco_1200.jpg",
+  "parsed_at": "2026-12-01T03:18:52Z",
+  "notes": "Date from the owner (photo had no date); time unknown, 12:00 used as a placeholder. Store location 'Pleasanton' confirmed by the owner (also printed on the meat/seafood labels as 1341 - PLEASANTON). Tag print date 11/09/26. Tag shows 2.498 price per bottle (4 bottles x 8.1 oz = 32.4 oz).",
+  "items": [
+    {
+      "line_no": 1,
+      "tag_text": "FEBREZE AIR MIST VARIETY 4 COUNT 8.1 OUNCES EA",
+      "product_key": "air-freshener-spray-variety-4ct-32-4oz-febreze",
+      "price": 9.99,
+      "price_unit": "each",
+      "regular_price": 9.99,
+      "on_sale": false,
+      "sale_label": null,
+      "sale_ends": null,
+      "printed_unit_price": null,
+      "store_item_id": "1352242",
+      "confidence": "high",
+      "needs_review": false,
+      "review_note": null
+    }
+  ]
+}

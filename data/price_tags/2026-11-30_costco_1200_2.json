@@ -1,0 +1,35 @@
+{
+  "id": "2026-11-30_costco_1200_2",
+  "store": {
+    "chain": "costco",
+    "name": "Costco - Pleasanton",
+    "address": null,
+    "city": "Pleasanton"
+  },
+  "date": "2026-11-30",
+  "time": "12:00",
+  "image_path": "price_tags/2026/2026-11-30_costco_1200_2.jpg",
+  "parsed_at": "2026-12-01T03:18:52Z",
+  "notes": "Date from the owner (photo had no date); time unknown, 12:00 used as a placeholder. Store location 'Pleasanton' confirmed by the owner (also printed on the meat/seafood labels as 1341 - PLEASANTON). Mfr's Instant Rebate $5.00 off $24.99, expires 12/20/26 (member-only savings valid Nov 16 - Dec 20, 2026). Limit 2. Tag shows 0.200 price per wash load.",
+  "items": [
+    {
+      "line_no": 1,
+      "tag_text": "TIDE ULTRA OXI PODS 100 COUNT",
+      "product_key": "laundry-detergent-pods-ultra-oxi-100ct-tide",
+      "price": 19.99,
+      "price_unit": "each",
+      "regular_price": 24.99,
+      "on_sale": true,
+      "sale_label": "Mfr's Instant Rebate",
+      "sale_ends": "2026-12-20",
+      "printed_unit_price": {
+        "value": 0.2,
+        "per": "count"
+      },
+      "store_item_id": "5247022",
+      "confidence": "high",
+      "needs_review": false,
+      "review_note": null
+    }
+  ]
+}

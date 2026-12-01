@@ -4,3 +4,11 @@ date,store_chain,store_name,product_key,product_name,category,brand,model,is_sto
 2026-11-09,costco,Costco,coffee-instant-house-blend-14oz-nescafe,"Coffee, instant, House Blend, 14 oz (Nescafe Taster's Choice)",coffee,Nescafe Taster's Choice,,false,21.99,each,21.99,false,,,1.5707,oz,1244454,2026-11-09_costco_1610
 2026-11-12,walmart,Walmart,tv-85in-vizio-4k-qled,"TV, Vizio 85"" 4K QLED",tvs,Vizio,,false,668.00,each,668.00,false,,,668.0000,count,,2026-11-12_walmart_1302
 2026-11-12,walmart,Walmart,tv-75in-samsung-m70,"TV, Samsung 75"" M70",tvs,Samsung,,false,498.00,each,648.00,true,Rollback,,498.0000,count,,2026-11-12_walmart_1304
+2026-11-30,costco,Costco - Pleasanton,air-freshener-spray-variety-4ct-32-4oz-febreze,"Febreze Air Mist air freshener spray, variety pack, 4 x 8.1 oz (32.4 oz total)",air_freshener,Febreze,,false,9.99,each,9.99,false,,,0.3083,oz,1352242,2026-11-30_costco_1200
+2026-11-30,costco,Costco - Pleasanton,laundry-detergent-pods-ultra-oxi-100ct-tide,"Tide Ultra Oxi laundry detergent pods, 100 count",laundry_pods,Tide,,false,19.99,each,24.99,true,Mfr's Instant Rebate,2026-12-20,0.1999,count,5247022,2026-11-30_costco_1200_2
+2026-11-30,costco,Costco - Pleasanton,laundry-detergent-liquid-advanced-power-oxi-138floz-tide,"Tide Advanced Power HE liquid laundry detergent with Oxi, 138 fl oz (78 loads)",laundry_detergent,Tide,,false,15.99,each,19.99,true,Mfr's Instant Rebate,2026-12-20,0.1159,fl_oz,3160440,2026-11-30_costco_1200_3
+2026-11-30,costco,Costco - Pleasanton,shrimp-white-u8-ez-peel,"Shrimp, white, U-8, EZ peel (raw, shell on)",seafood,,,false,15.99,lb,15.99,false,,,15.9900,lb,16194,2026-11-30_costco_1200_4
+2026-11-30,costco,Costco - Pleasanton,beef-ground-88-12,"Ground beef, 88/12",meat,,,false,5.99,lb,5.99,false,,,5.9900,lb,33724,2026-11-30_costco_1200_5
+2026-11-30,costco,Costco - Pleasanton,tilapia-whole,"Tilapia, whole, fresh",seafood,,,false,4.99,lb,4.99,false,,,4.9900,lb,13412,2026-11-30_costco_1200_6
+2026-11-30,costco,Costco - Pleasanton,shrimp-white-9-14-head-on,"Shrimp, white, 9/14, whole head-on",seafood,,,false,5.99,lb,5.99,false,,,5.9900,lb,16783,2026-11-30_costco_1200_7
+2026-11-30,costco,Costco - Pleasanton,shrimp-white-u15-ez-peel,"Shrimp, white, U-15, EZ peel (raw, shell on)",seafood,,,false,9.99,lb,9.99,false,,,9.9900,lb,40606,2026-11-30_costco_1200_8

@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-30_costco_1200_5",
+  "store": {
+    "chain": "costco",
+    "name": "Costco - Pleasanton",
+    "address": null,
+    "city": "Pleasanton"
+  },
+  "date": "2026-11-30",
+  "time": "12:00",
+  "image_path": "price_tags/2026/2026-11-30_costco_1200_5.jpg",
+  "parsed_at": "2026-12-01T03:18:52Z",
+  "notes": "Date from the owner (photo had no date); time unknown, 12:00 used as a placeholder. Store location 'Pleasanton' confirmed by the owner (also printed on the meat/seafood labels as 1341 - PLEASANTON). Package label (Kirkland Signature). This tray: 6.27 lb, total $37.56. Packed Nov 30, best by Dec 01, 2026.",
+  "items": [
+    {
+      "line_no": 1,
+      "tag_text": "GROUND BEEF 88% LEAN / 12% FAT",
+      "product_key": "beef-ground-88-12",
+      "price": 5.99,
+      "price_unit": "lb",
+      "regular_price": 5.99,
+      "on_sale": false,
+      "sale_label": null,
+      "sale_ends": null,
+      "printed_unit_price": null,
+      "store_item_id": "33724",
+      "confidence": "high",
+      "needs_review": false,
+      "review_note": null
+    }
+  ]
+}
